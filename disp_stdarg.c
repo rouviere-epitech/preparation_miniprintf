@@ -1,13 +1,12 @@
 /*
 ** EPITECH PROJECT, 2025
-** my_isneg.c
+** disp_stdarg.c
 ** File description:
-** Displays either N if the integer passed as parameter is negative or P,
-** if positive or null.
+** Displays either a string, a int or a char.
 */
 #include <stdio.h>
 #include <stdarg.h>
-#include "my.h"
+#include "include/my.h"
 
 void disp_stdarg(char *s, ...)
 {

@@ -1,15 +1,14 @@
 /*
 ** EPITECH PROJECT, 2025
-** my_isneg.c
+** sum_strings_length.c
 ** File description:
-** Displays either N if the integer passed as parameter is negative or P,
-** if positive or null.
+** Displays the sum of the strings's length.
 */
 #include <stdio.h>
 #include <stdarg.h>
-#include "my.h"
+#include "include/my.h"
 
-int sum_numbers(int n, ...)
+int sum_strings_length(int n, ...)
 {
     va_list list;
     int res = 0;

@@ -1,12 +1,12 @@
 /*
 ** EPITECH PROJECT, 2025
-** my_isneg.c
+** sum_numbers.c
 ** File description:
-** Displays either N if the integer passed as parameter is negative or P,
-** if positive or null.
+** Displays the sum of the numbers in entry.
 */
 #include <stdio.h>
 #include <stdarg.h>
+#include "include/my.h"
 
 int sum_numbers(int n, ...)
 {
